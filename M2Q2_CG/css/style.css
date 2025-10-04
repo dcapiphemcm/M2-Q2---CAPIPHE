@@ -1,11 +1,9 @@
-/* Fullscreen canvas, no scrollbars */
 html, body { height: 100%; margin: 0; }
 body { background: #111; overflow: hidden; }
 canvas { display: block; }
 
-
-/* Simple instructions overlay */
-#ui {
+#ui 
+{
 position: absolute; top: 12px; left: 12px; color: #fff; font-family: Arial, sans-serif;
 background: rgba(0,0,0,0.35); padding: 8px 10px; border-radius: 6px; font-size: 13px;
 }
